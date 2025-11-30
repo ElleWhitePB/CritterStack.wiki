@@ -11,7 +11,7 @@ This wiki will help you understand the core creatures currently cataloged, where
 
 ## 📚 Wiki Categories
 
-### **1. Species Index**
+### **1. [Species Index](https://github.com/ElleWhitePB/CritterStack/wiki/Species)**
 Profiles for every creature currently recognized by the Department.
 
 - Gleeble  
