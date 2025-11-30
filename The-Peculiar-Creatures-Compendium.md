@@ -14,18 +14,17 @@ This wiki will help you understand the core creatures currently cataloged, where
 ### **1. [Species Index](https://github.com/ElleWhitePB/CritterStack/wiki/Species)**
 Profiles for every creature currently recognized by the Department.
 
-- Gleeble  
-- Moon-Pip  
-- Thornbellow  
-- Sootling  
-- Eye-Sprite  
-- Hearthmare  
-- Wandergrub  
-- Lanternback  
-- Marrowfin  
-- FrostNib  
-- Star-Moth  
-
+- [Gleeble](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-gleeble)
+- [Moon-Pip](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-moon-pip) 
+- [Thornbellow](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-thornbellow)  
+- [Sootling](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-sootling) 
+- [Eye-Sprite](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-eye-sprite)  
+- [Hearthmare](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-hearthmare)
+- [Wandergrub](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-wandergrub)
+- [Lanternback](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-lanternback)
+- [Marrowfin](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-marrowfin)
+- [FrostNib](https://github.com/ElleWhitePB/CritterStack/wiki/Species#%EF%B8%8F-frostnib)
+- [Star-Moth](https://github.com/ElleWhitePB/CritterStack/wiki/Species#-star-moth)
 ---
 
 ### **2. Biome Index**  
