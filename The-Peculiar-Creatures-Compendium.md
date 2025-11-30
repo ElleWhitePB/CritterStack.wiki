@@ -28,7 +28,6 @@ Profiles for every creature currently recognized by the Department.
 ---
 
 ### **2. Biome Index**  
-*Coming Soon — you’ll fill these out as you build the zones.*
 
 Expected biomes include:
 
